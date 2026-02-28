@@ -24,3 +24,4 @@ Commands grouped by functionality.
 ### Plugins
 
 - `plug` - Add plugin
+- `unplug` - Remove plugin
